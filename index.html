@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Typing Speed Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Typing Speed Game</h1>
+<p class="subtitle">Start typing to begin</p>
+
+<div class="controls">
+  <div>
+    <button data-time="15">15s</button>
+    <button data-time="30">30s</button>
+    <button data-time="60">60s</button>
+    <button data-time="endless" class="active">Endless</button>
+  </div>
+
+  <div>
+    <button data-difficulty="easy" class="active">Easy</button>
+    <button data-difficulty="medium">Medium</button>
+    <button data-difficulty="hard">Hard</button>
+  </div>
+
+  <select id="mode">
+    <option value="line">1 Line</option>
+    <option value="para1">1 Paragraph</option>
+    <option value="para2">2 Paragraphs</option>
+    <option value="long">Long Text</option>
+  </select>
+
+  <button id="restart">Restart</button>
+</div>
+
+<div id="textDisplay"></div>
+
+<input id="textInput" placeholder="Start typing..." disabled />
+
+<div class="stats">
+  <span>WPM: <b id="wpm">0</b></span>
+  <span>Accuracy: <b id="accuracy">100%</b></span>
+  <span>Errors: <b id="errors">0</b></span>
+  <span>Time: <b id="time">∞</b></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
